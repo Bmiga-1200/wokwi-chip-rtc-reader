@@ -1,0 +1,10 @@
+dist/
+*.o
+*.wasm
+build/
+.vscode/
+.DS_Store
+chip.zip
+.tools/
+.agent/active-task.md
+.agent/project-context.md

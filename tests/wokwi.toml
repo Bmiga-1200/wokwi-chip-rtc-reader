@@ -1,0 +1,11 @@
+[wokwi]
+version = 1
+firmware = "../src/rtc-reader.chip.c" # this is a decoy!
+elf = "./rtc_readout/build/arduino.avr.uno/rtc_readout.ino.elf"
+rfc2217ServerPort = 4000
+gdbServerPort=3333
+
+[[chip]]
+name = 'rtc-reader'  # To use the chip in diagram.json, add a part with "chip-rtc-reader" type.
+binary = '../dist/rtc-reader.chip.wasm'
+
